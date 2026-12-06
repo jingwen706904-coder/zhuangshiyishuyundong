@@ -1,0 +1,16 @@
+{
+  "capabilities": {
+    "include_hierarchy": true,
+    "include_inline_objects": true,
+    "include_char_details": true,
+    "include_table_structure": true,
+    "pages": true,
+    "title_tree": true
+  },
+  "config": {
+    "force_engine": "textin",
+    "engine_params": {
+      "parse_mode": "vlm"
+    }
+  }
+}

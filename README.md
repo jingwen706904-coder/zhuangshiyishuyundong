@@ -1,6 +1,19 @@
-# 装饰艺术运动文献解析 · Owen Jones《装饰的文法》(1856)
+# 装饰艺术运动文献解析
 
-本仓库收录 **桌面「装饰艺术运动」文件夹** 中 Owen Jones *The Grammar of Ornament*（London: Day & Son, 1856）的高精度 API 解析结果，以及基于解析稿完成的结构与内容分析。
+本仓库收录「装饰艺术运动」相关文献的高精度 API 解析结果，以及基于解析稿完成的结构与内容分析。
+
+## 批次目录
+
+| 批次 | 内容 | 解析方式 |
+| --- | --- | --- |
+| [`2026-12-07_ArtDeco_20papers/`](2026-12-07_ArtDeco_20papers/README.md) | 20 篇开放获取论文（设计史研究偏向），255 页，VLM 高精度 + OCR | TextIn xParse API `parse_mode=vlm` |
+| 根目录（本 README 以下） | Owen Jones《装饰的文法》(1856)，612 页 | MinerU API v4 `model_version=vlm` + OCR |
+
+---
+
+## 批次一：Owen Jones《装饰的文法》(1856)
+
+本仓库根目录收录 **桌面「装饰艺术运动」文件夹** 中 Owen Jones *The Grammar of Ornament*（London: Day & Son, 1856）的高精度 API 解析结果，以及基于解析稿完成的结构与内容分析。
 
 ## 本次工作
 

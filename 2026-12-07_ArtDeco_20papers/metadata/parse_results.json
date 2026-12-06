@@ -1,0 +1,2051 @@
+[
+  {
+    "i": 1,
+    "status": "ok",
+    "title": "A Study of Art Déco in the Context of Modern Chinese Design History",
+    "local": "data/pdfs/05.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 16,
+    "title_tree": [
+      {
+        "element_id": "78953cc8c7e323cee7af8cefe43a4a7db78e11689bdef116eaae21e4154e06a1",
+        "level": 1,
+        "page_number": 1,
+        "title": "MICHELANGELO SCHOLAR PUBLISHING LIMITED"
+      },
+      {
+        "element_id": "f13fb26ad3218d69d311ca88ebfcac5d6b4de60ad44035c154f2fe4e20ff16a5",
+        "level": 1,
+        "page_number": 1,
+        "title": "RESEARCH ARTICLE"
+      },
+      {
+        "children": [
+          {
+            "element_id": "94c1af604a854340c858aa8530ddd60123e3125ba8827dd864dd2b22a71caeb9",
+            "level": 2,
+            "page_number": 1,
+            "title": "ABSTRACT:"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "element_id": "2dacfc4df79ebf532020cafd78613a8cfe6e73aa2db1089a47b4dbb085ffec81",
+                    "level": 4,
+                    "page_number": 2,
+                    "title": "Managing Editor:"
+                  }
+                ],
+                "element_id": "1890970c87d544faac28831a8d5e659f703c793daeb46e22b74a611aa698fee8",
+                "level": 3,
+                "page_number": 2,
+                "title": "DH of MSPL"
+              }
+            ],
+            "element_id": "2d34be2095d19b8969e88bc7806439e09bf86c676d4f68016de59985cb3aaf70",
+            "level": 2,
+            "page_number": 2,
+            "title": "Research Article"
+          }
+        ],
+        "element_id": "8c1e51aa8280213948c62b8e3347d50583fdee6ef6a1b0780864477d7035fe02",
+        "level": 1,
+        "page_number": 1,
+        "title": "A Study of Art Déco in the Context of Modern Chinese Design History"
+      },
+      {
+        "children": [
+          {
+            "element_id": "dbd0995c325405a8468c5b102f602b9454e9b136bcc4f9d851f428314e265af3",
+            "level": 2,
+            "page_number": 2,
+            "title": "Introduction"
+          },
+          {
+            "element_id": "125b4a21200cefb335483d409b990055802c84abbc0dd7ef57d7f1f4bd76631b",
+            "level": 2,
+            "page_number": 3,
+            "title": "1. The China Pavilion at the Exposition Internationale des Arts Décoratifs et Industriels Modernes"
+          },
+          {
+            "element_id": "9957aa42cdca7565035950cffd2ddb837f4065d3bf2145961fa565112eec2128",
+            "level": 2,
+            "page_number": 5,
+            "title": "2. The Popularity and Transformation of the Art Déco Movement in China"
+          },
+          {
+            "element_id": "49d5b81d9a8e7fb99cc0b0eb0270067875c65eaac49681b11869a263bd01f2a8",
+            "level": 2,
+            "page_number": 10,
+            "title": "3. Art Déco Studies in the Chinese Context"
+          },
+          {
+            "element_id": "d9acb4b6a46d8e8a2b934502bc6f067848c6d04c44eae5061be7be261d915b69",
+            "level": 2,
+            "page_number": 13,
+            "title": "4. The Art Déco Movement, Modern Design History and the Chinese Perspective"
+          },
+          {
+            "element_id": "8f985757bd028e641c590459f3781b5cd975ed052fcf456d110fe0578fc15828",
+            "level": 2,
+            "page_number": 15,
+            "title": "Conclusion"
+          },
+          {
+            "element_id": "8c70066c40fb2c47ecc70aa6038d34ba16f5d0f189c374c4a578952ab92b0ebf",
+            "level": 2,
+            "page_number": 15,
+            "title": "Author Contributions:"
+          },
+          {
+            "element_id": "1823051fc01841053244b9b962d60c09fec1c178e150007c0fc2310e9899292e",
+            "level": 2,
+            "page_number": 16,
+            "title": "Funding:"
+          },
+          {
+            "element_id": "464b005350eb5f85ed1241d62da9a318cecc56d3dcf72e9918f84a213f667253",
+            "level": 2,
+            "page_number": 16,
+            "title": "Acknowledgments:"
+          },
+          {
+            "children": [
+              {
+                "element_id": "06260ba3995e16ca3e3cb2d901f44d3b325367fd582687e7262043ceeae21f71",
+                "level": 3,
+                "page_number": 16,
+                "title": "Cultural and Bias-free Statement:"
+              }
+            ],
+            "element_id": "c1cbf9590d93f245817c8a0002b26e543460779d3ff1349a7565a8cedabb5911",
+            "level": 2,
+            "page_number": 16,
+            "title": "Conflicts of Interest:"
+          },
+          {
+            "element_id": "1774e09d3ad0d1d61eceb338823f71df3f72a3f04c3bdd8e7f5c5c1db67f1e09",
+            "level": 2,
+            "page_number": 16,
+            "title": "Declaration of Generative AI and AI-Assisted Technologies in the Writing Process:"
+          },
+          {
+            "element_id": "75627d2aedae425994b2f975e479b65953539786db84e801a029c5cd9808f453",
+            "level": 2,
+            "page_number": 16,
+            "title": "About the Author(s):"
+          },
+          {
+            "element_id": "74fbad0f6e492973bba06da34f026d6f12837348f5a9afd78de669415b07cedb",
+            "level": 2,
+            "page_number": 16,
+            "title": "References"
+          }
+        ],
+        "element_id": "e74ed74ec39dc75dddd83bc4a340b5f1d60944b6aba0cf9e934aae2892c1cb64",
+        "level": 1,
+        "page_number": 2,
+        "title": "A Study of Art Déco in the Context of Modern Chinese Design History"
+      }
+    ],
+    "elements_count": 138,
+    "vlm_image_desc_tags": 10,
+    "markdown_len": 46401,
+    "file_id": "e518a566f8cf4f54a6e903c5c3144a6e",
+    "job_id": "ca0bd337a6a94209a2abbac603eb793a"
+  },
+  {
+    "i": 2,
+    "status": "ok",
+    "title": "Prosthetic Nostalgia: History and Memory in “Art Deco Napier”",
+    "local": "data/pdfs_extra/e01.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 21,
+    "title_tree": [
+      {
+        "children": [
+          {
+            "element_id": "6cc365200cb4564823d4df317bdd53f1106b9686aeb3d020dd81ecbfd8510df6",
+            "level": 2,
+            "page_number": 1,
+            "title": "Abstract"
+          },
+          {
+            "children": [
+              {
+                "element_id": "6e6c9edf307b908beefac2081d74b634a16e9dde3c4e7326ae82c217fdf12d27",
+                "level": 3,
+                "page_number": 2,
+                "title": "The Napier Earthquake"
+              },
+              {
+                "element_id": "a7fa6b3e4676848d4441ea3bfd8619a4b25623151bb069abd9c7ffea42986e93",
+                "level": 3,
+                "page_number": 4,
+                "title": "Art Deco"
+              }
+            ],
+            "element_id": "0a7e4ea2a62ec59d09e45e0133bad6df7b698bbb73b1410c5ac25179412c20d0",
+            "level": 2,
+            "page_number": 1,
+            "title": "Introduction"
+          },
+          {
+            "element_id": "c1d6fb6400f4d7bd11e2ddb43709fc06b96b775bf17a824c8ad7c4322c2387bf",
+            "level": 2,
+            "page_number": 5,
+            "title": "Facets and Modalities of Nostalgia"
+          },
+          {
+            "element_id": "7c466396f0b08359a65cca433d51df443998a5d257608dbc844f37d7436a33d2",
+            "level": 2,
+            "page_number": 12,
+            "title": "The Role of Heritage in Napier's Built Environment"
+          },
+          {
+            "element_id": "7bdd9ba9bb9db0e4bb500e6972a1a29f34d8c1b0894b1297e609ffc6b45112c9",
+            "level": 2,
+            "page_number": 13,
+            "title": "Commodification of Nostalgia in Napier"
+          },
+          {
+            "element_id": "b2cdeae933d59cbd391406e59bba2caad60936ebbf600b4e5e7c1ee49d8e1b2e",
+            "level": 2,
+            "page_number": 16,
+            "title": "Notion of Prosthetic Nostalgia"
+          },
+          {
+            "element_id": "0d5cd949f1379b722f5294a1d82673d67d8621ae16a8212cbe4e4572b1fcbb11",
+            "level": 2,
+            "page_number": 18,
+            "title": "Conclusion"
+          }
+        ],
+        "element_id": "295d44381b9c10aa24046808f586290e11ee5025c17118247840e87ecbf2690a",
+        "level": 1,
+        "page_number": 1,
+        "title": "Prosthetic Nostalgia: History and Memory in \"Art Deco Napier\""
+      }
+    ],
+    "elements_count": 178,
+    "vlm_image_desc_tags": 12,
+    "markdown_len": 59848,
+    "file_id": "bd0fbd48cb144366813bc042d13af4cf",
+    "job_id": "04ce79b6ee2b4e58aaea9be28410d395"
+  },
+  {
+    "i": 3,
+    "status": "ok",
+    "title": "MODERNIST HERITAGE OF KARACHI: AN ARCHIVAL OF A COLLECTIVE MEMORY FROM AN ART DECO LENS",
+    "local": "data/pdfs_extra/e00.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 10,
+    "title_tree": [
+      {
+        "children": [
+          {
+            "element_id": "0e58b0c401f23c984829f538597d54efea80d4626af7af1c3c655519eec4e0f6",
+            "level": 2,
+            "page_number": 1,
+            "title": "Ghania Shams Khan*"
+          },
+          {
+            "element_id": "ba3d7f3c5cf5abaa654d143bce5a2eab4a100fe76846e453ea3c7da33a4fee39",
+            "level": 2,
+            "page_number": 1,
+            "title": "Article DOI:"
+          },
+          {
+            "children": [
+              {
+                "element_id": "151d85b80dec13ad5c84d42084ca222debd3c9355d3d1a6ae7a04696e222f1ae",
+                "level": 3,
+                "page_number": 1,
+                "title": "Copyright Information:"
+              }
+            ],
+            "element_id": "74c304272f3a749dc398eba0879cb6fa1da7e72a0b5dc397211ab31c55c21742",
+            "level": 2,
+            "page_number": 1,
+            "title": "Article Citation:"
+          },
+          {
+            "element_id": "7c20a6a2e1e7dd1ec704334c521f26c83bb66e06cb4aa9046fc9302b0a5f9274",
+            "level": 2,
+            "page_number": 1,
+            "title": "ABSTRACT"
+          },
+          {
+            "element_id": "a01bfcfe0c5061753c5fb4767fb58ad1ea8d620b901674ff7231f31286f785be",
+            "level": 2,
+            "page_number": 2,
+            "title": "INTRODUCTION"
+          },
+          {
+            "element_id": "bd9945ef38e9ac7ee0c8866d797dfdab5d0ac6724371c61cf01dac4bbbf5b172",
+            "level": 2,
+            "page_number": 2,
+            "title": "A CRITICAL HISTORICAL BACKGROUND OF KARACHI'S ARCHITECTURAL AESTHETICS"
+          },
+          {
+            "element_id": "4d056d0e9855c50b1c8256deba69e760d0a3feae0df922f6f95841238370f4e6",
+            "level": 2,
+            "page_number": 3,
+            "title": "FROM GLOBAL TO LOCAL: A TYPLOGICAL ANALYSIS OF ART DECO HOMES"
+          },
+          {
+            "element_id": "e32b717656ce0f658bd05fd59c3b09e20170f8675615463b88b46183e37023f4",
+            "level": 2,
+            "page_number": 8,
+            "title": "A SHIFT IN DESIRE TOWARDS THE BUILT"
+          },
+          {
+            "element_id": "6db6327a647cd4eca9a44df560c27a558d84155651669137f21e92eccc9833de",
+            "level": 2,
+            "page_number": 10,
+            "title": "REFERENCES"
+          }
+        ],
+        "element_id": "410b6fd0bae92c50aac83cba3a4fa867ebbfbb0f8fd4df661e583ffe2b14d557",
+        "level": 1,
+        "page_number": 1,
+        "title": "MODERNIST HERITAGE OF KARACHI: AN ARCHIVAL OF A COLLECTIVE MEMORY FROM AN ART DECO LENS."
+      }
+    ],
+    "elements_count": 108,
+    "vlm_image_desc_tags": 14,
+    "markdown_len": 35683,
+    "file_id": "d57335ae1dec4d3db597cf9bc2986a12",
+    "job_id": "b54e8bc205ef4e478e3dc9b101183a49"
+  },
+  {
+    "i": 4,
+    "status": "ok",
+    "title": "Adaptations in early 20th-century modern Chinese architecture: The pursuit of a “new architectural style” in Art Deco",
+    "local": "data/pdfs/03.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 9,
+    "title_tree": [
+      {
+        "element_id": "d845dfad4d209614a2f78b617b7dd84e12c4fa0361f91ff05d6d55cb66b6fd52",
+        "level": 1,
+        "page_number": 1,
+        "title": "Prudence Lau"
+      },
+      {
+        "element_id": "78cf07201ba8fe061c4319c720e45afcdd7d126e04a7e9607046446372d9c64c",
+        "level": 1,
+        "page_number": 1,
+        "title": "ORIGINAL ARTICLE"
+      },
+      {
+        "children": [
+          {
+            "element_id": "06595b18e295534f230f0493749e26c78fd2fa8ef88d308f14beed852b3464dc",
+            "level": 2,
+            "page_number": 1,
+            "title": "Prudence Lau* and Zuoyi Chen"
+          },
+          {
+            "element_id": "e73d964d93c19662526822d605607f51f1a654f1999e39b80cf77e4103326ab2",
+            "level": 2,
+            "page_number": 1,
+            "title": "Abstract"
+          },
+          {
+            "element_id": "e6f4e5e9002d7dbdf0a8df3155c232996bb0b84fb050131b0bcaf9946a60a12d",
+            "level": 2,
+            "page_number": 1,
+            "title": "1. Introduction"
+          },
+          {
+            "element_id": "9977543bfae4e0fa193563c0e5d0bdc976f6ab18be0c3e6a24f65d2cddb39673",
+            "level": 2,
+            "page_number": 2,
+            "title": "2. Data and methods"
+          },
+          {
+            "children": [
+              {
+                "element_id": "a6bca470c5af11e6e03d33dd4c0a3f91f71cb47fdc0c59c382e7b1d15cc94ba0",
+                "level": 3,
+                "page_number": 3,
+                "title": "3.1. Crédit Foncier d’Extrême-Orient as an early propagator in modern Chinese architecture"
+              },
+              {
+                "element_id": "6da4a91e3a720078d9b4c1de09cc1fef0160b2449482af2a6ed8b63181f0d8c7",
+                "level": 3,
+                "page_number": 3,
+                "title": "3.2. The rise of modern Chinese architecture"
+              }
+            ],
+            "element_id": "3ececfb90637fbdb0faebf3b20634177a875dc2b64929054e00a2cf7a517b422",
+            "level": 2,
+            "page_number": 3,
+            "title": "3. Results"
+          },
+          {
+            "children": [
+              {
+                "element_id": "a4362d44c1a700bf433592f7e60bc535765adf58a070874398be60a043055e7c",
+                "level": 3,
+                "page_number": 5,
+                "title": "4.1. A transition in modern Chinese art and architecture"
+              }
+            ],
+            "element_id": "0aa7f83a2701a6de928ae19fd6ef2343ddad527eb3f09a9b431f2f9755a12844",
+            "level": 2,
+            "page_number": 5,
+            "title": "4. Discussion"
+          },
+          {
+            "element_id": "f011d06cc95d4a4318583710c7205864d52140b30e2aad47a8f61165a2ce9613",
+            "level": 2,
+            "page_number": 7,
+            "title": "5. Conclusion"
+          },
+          {
+            "element_id": "c0aa76e2034eb5c53ec0fcef912d4f1f766e1cc3d3fd24bc8aa674779aa7aedb",
+            "level": 2,
+            "page_number": 8,
+            "title": "Acknowledgments"
+          },
+          {
+            "element_id": "7cd6f868395f9b7f46680ab25a539e14ea80611266e7436a9eb8c697787e9d63",
+            "level": 2,
+            "page_number": 8,
+            "title": "Funding"
+          },
+          {
+            "element_id": "f3ced594eb698b90687dec9970a080e4d835c2118e44d661ea4c2a11badcf661",
+            "level": 2,
+            "page_number": 8,
+            "title": "Conflict of interest"
+          },
+          {
+            "children": [
+              {
+                "element_id": "2a5c72c8853f65b0f79916596024c968416acda553bbf92e5252585a7d7085b0",
+                "level": 3,
+                "page_number": 8,
+                "title": "Ethics approval and consent to participate"
+              },
+              {
+                "element_id": "9bf7aaddd021cab73e28b16de84ea2334af764e0730e7530c70f957488fcd56a",
+                "level": 3,
+                "page_number": 8,
+                "title": "Consent for publication"
+              }
+            ],
+            "element_id": "87949deea687512b4cde001ceb28420e7a92f7c0741c763285a06769c524b38a",
+            "level": 2,
+            "page_number": 8,
+            "title": "Author contributions"
+          },
+          {
+            "element_id": "1cea5a300308caa87d660a2dddff28fb6f752bca5b44bffef24ae8cfc2c9bfd9",
+            "level": 2,
+            "page_number": 8,
+            "title": "Availability of data"
+          },
+          {
+            "element_id": "94f129318a59cd78e50ebf54c6567710018c620066263d3c877007e763435cf1",
+            "level": 2,
+            "page_number": 8,
+            "title": "Further disclosure"
+          },
+          {
+            "element_id": "a8d6e5925d64368f65ceee5000f7ac7eb3a12374a7e57af911d40b850af708ad",
+            "level": 2,
+            "page_number": 8,
+            "title": "References"
+          }
+        ],
+        "element_id": "e3393b6b3d1e81fac5ad75886fc835738c02806a98bcd4ebc0c203870d829288",
+        "level": 1,
+        "page_number": 1,
+        "title": "Adaptations in early 20th-century modern Chinese architecture:The pursuit of a \"new architectural style\"in Art Deco"
+      }
+    ],
+    "elements_count": 168,
+    "vlm_image_desc_tags": 8,
+    "markdown_len": 41055,
+    "file_id": "7782b4ed370a4724a343ba8c597bef7d",
+    "job_id": "b72ddbdca16e42f4a5ee8990d6ef3f9e"
+  },
+  {
+    "i": 5,
+    "status": "ok",
+    "title": "TROPICAL ART DECO ARCHITECTURE IN BANDUNG 1925 - 1940: HOW GLOBAL ISSUES UNDERGO LOCALIZATION",
+    "local": "data/pdfs/12.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 11,
+    "title_tree": [
+      {
+        "children": [
+          {
+            "element_id": "d1e559b43d9551f5472d929a84e3dd64d3b0b60215c6b34852d4ab6fa7987bfa",
+            "level": 2,
+            "page_number": 1,
+            "title": "ABSTRACT"
+          },
+          {
+            "element_id": "b099e8f7ea57fcac0aa9454dd0007aec02cfb7a506b04eb7f49abe1ce6aa8523",
+            "level": 2,
+            "page_number": 1,
+            "title": "1. PREFACE"
+          },
+          {
+            "children": [
+              {
+                "element_id": "d64ad7b7e82ae7e0989fb4632c33cd64908245b5c23d2ca8a0550e501c135b08",
+                "level": 3,
+                "page_number": 2,
+                "title": "Art Deco in Indonesia: Colonialism, Tropical Climate, and Culture"
+              }
+            ],
+            "element_id": "b52addcb50a5bebe972ba5821d7f0e4bd000831b987f7e26630aa0f14505a1ed",
+            "level": 2,
+            "page_number": 1,
+            "title": "Art Deco and the Journey of Modern Movement in Architecture"
+          },
+          {
+            "element_id": "a1ab351a2a0eae1701f362d8f4e10cbed6e67140c001ff2e3788d645626c8410",
+            "level": 2,
+            "page_number": 3,
+            "title": "2. RESEARCH METHOD"
+          },
+          {
+            "children": [
+              {
+                "element_id": "62c6858b488eec35994ba7968aafd2192e9454e796181b8e12497f3cc9e91c50",
+                "level": 3,
+                "page_number": 4,
+                "title": "De Majestic (1925)"
+              },
+              {
+                "element_id": "962be7efa488116d045472e020d02859dc36b9e1eddb52bfa1130b2427ec7928",
+                "level": 3,
+                "page_number": 5,
+                "title": "Hotel Grand Preanger (1929)"
+              },
+              {
+                "children": [
+                  {
+                    "element_id": "60015550bc2a1269d64f7c85b298cf57c256efce9737c0fb63227b83b23134ff",
+                    "level": 4,
+                    "page_number": 6,
+                    "title": "Denis Building (1936)"
+                  },
+                  {
+                    "element_id": "20659473c18eb67a5088c8a6e8a2127372db5db570166a7ff2a2cf0a75280722",
+                    "level": 4,
+                    "page_number": 7,
+                    "title": "Hotel Savoy Homann (1939)"
+                  }
+                ],
+                "element_id": "71419db7108869e4ca209e06741f934147660b7daee2e2cc2589c7bef5e21264",
+                "level": 3,
+                "page_number": 6,
+                "title": "Tropical art deco by A. F. Aalbers: climate adaptation and forms of neoplasticism"
+              },
+              {
+                "element_id": "bfc358efd284bc7dd31764cb17dd7a7096499a8aeaebdad8c86afd0e1da5259a",
+                "level": 3,
+                "page_number": 8,
+                "title": "Tropical Art Deco Architecture in Bandung 1925-1940: How Global Issues Undergo Localization"
+              }
+            ],
+            "element_id": "398c6f88ec04a2a68f9c2bdf8e3789717c1554b963b83e70b3d039ffcfe6b9a0",
+            "level": 2,
+            "page_number": 3,
+            "title": "3. RESULT AND DISCUSSION"
+          },
+          {
+            "element_id": "85af3812ee0936cb5f6ecd8f1a161a2a1c68cc30bdabb3968e295498b34104d0",
+            "level": 2,
+            "page_number": 9,
+            "title": "4. CONCLUSIONS AND RECOMMENDATIONS"
+          },
+          {
+            "element_id": "641b004c94afa7abec481695b4ba258e86a768c158574f111f9063fbc7381382",
+            "level": 2,
+            "page_number": 9,
+            "title": "Acknowledgement"
+          },
+          {
+            "element_id": "fb06b04dcf9cd7fabf5babec07b5ef6d2a8ed285cb9075984aead7489df3a4ef",
+            "level": 2,
+            "page_number": 9,
+            "title": "REFERENCE"
+          }
+        ],
+        "element_id": "6bab5460432ba338121cbadcc5a21500cb07a011181653356715ecf7d5b1290f",
+        "level": 1,
+        "page_number": 1,
+        "title": "TROPICAL ART DECO ARCHITECTURE IN BANDUNG 1925-1940: HOW GLOBAL ISSUES UNDERGO LOCALIZATION"
+      }
+    ],
+    "elements_count": 133,
+    "vlm_image_desc_tags": 8,
+    "markdown_len": 36699,
+    "file_id": "2448c1d7acbf4e228550f5bfd0d5ab67",
+    "job_id": "23151e86f3274c869b62a5ad21764d3b"
+  },
+  {
+    "i": 6,
+    "status": "ok",
+    "title": "Bulacan capitol building: A reconnaissance survey of art deco heritage structure designed by Arch. Juan M. Arellano",
+    "local": "data/pdfs_extra/e05.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 13,
+    "title_tree": [
+      {
+        "element_id": "d1796962347e47146089efebad112b753c081e1fe211a82218c7329b29b1efaa",
+        "level": 1,
+        "page_number": 1,
+        "title": "(RESEARCH ARTICLE)"
+      },
+      {
+        "children": [
+          {
+            "element_id": "4d3cda808f50e3456305aea1e7e75257cb883228ab985c41e0e08dc662a2417b",
+            "level": 2,
+            "page_number": 1,
+            "title": "Abstract"
+          },
+          {
+            "element_id": "749c0c153579f6e9cd115587f4ed35b8fcdcce8b641a9f973eb2c20b2a8ca1c5",
+            "level": 2,
+            "page_number": 1,
+            "title": "1. Introduction"
+          },
+          {
+            "element_id": "936804559cd05f61ec24fe3a2927a58f3593c2cc087246cb32219d2d4e137464",
+            "level": 2,
+            "page_number": 2,
+            "title": "2.Methodology"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "element_id": "4b9f74206903c6264cbe7f1679043b9034904240f38b40b3e9e48867ed84ee05",
+                    "level": 4,
+                    "page_number": 9,
+                    "title": "3.1.1. Renovation of Juan Arellano-designed Bulacan Provincial Capitol criticized"
+                  }
+                ],
+                "element_id": "1143a092ed0607b7ca40f3d6e09c3968f446eb9af3a2dfcc1273633cd25c9ffa",
+                "level": 3,
+                "page_number": 7,
+                "title": "3.1. History of the Structure"
+              },
+              {
+                "children": [
+                  {
+                    "element_id": "44f8d5eb24d7ec171683b1395d4bedbfa8988832131cec3521492156f47ee572",
+                    "level": 4,
+                    "page_number": 9,
+                    "title": "3.2.1.Architectural and Aesthetic Significance"
+                  },
+                  {
+                    "children": [
+                      {
+                        "element_id": "c2d46e1757efc531d635a785e2876ddeabcdb25678f1045fa79c6522df46ed7d",
+                        "level": 5,
+                        "page_number": 9,
+                        "title": "Status/Condition of Structure"
+                      },
+                      {
+                        "element_id": "f57e2c95e91f8ae0b1cff1a2c745d94221d3f54ec9047e9bddcd6e4a232a264d",
+                        "level": 5,
+                        "page_number": 9,
+                        "title": "Remarks"
+                      },
+                      {
+                        "children": [
+                          {
+                            "element_id": "becbaf6912dd73e8adbb5ad5f9cceb315de0380398be77ecbae22fd1eb293bc3",
+                            "level": 6,
+                            "page_number": 10,
+                            "title": "Global Journal of Engineering and Technology Advances, 2022, 10(03), 052-064"
+                          }
+                        ],
+                        "element_id": "7382cb150760b256eba8bd691949024013a23b23504c50902859622bf7a00076",
+                        "level": 5,
+                        "page_number": 9,
+                        "title": "Integrity of the Structure"
+                      },
+                      {
+                        "element_id": "b4082d82fa942fcad75d556f72df8a3104f1b802134ab75f81b7cc654a8386e0",
+                        "level": 5,
+                        "page_number": 10,
+                        "title": "Constraints/Threats/Issue"
+                      },
+                      {
+                        "element_id": "c3fa5d4da2ba5b58b1ea6e90123c20766888d5e43d86a05f9b98f8a7a532a4cb",
+                        "level": 5,
+                        "page_number": 10,
+                        "title": "Conservation Measures"
+                      }
+                    ],
+                    "element_id": "c3935f4796d031c9fc4494fc03381595021d87b0f02ef1b491d2acd2ef9e6f89",
+                    "level": 4,
+                    "page_number": 9,
+                    "title": "3.2.2. Conservation"
+                  }
+                ],
+                "element_id": "3fcb48c1bfd85feb09bc7783a96064c0774c39ad66b33e2634cc22d2134e1b49",
+                "level": 3,
+                "page_number": 9,
+                "title": "3.2.Significance"
+              }
+            ],
+            "element_id": "e6c71d9e32c9f8f0811a93137fdbc1227998f002c2623e03315f523dbfb2f720",
+            "level": 2,
+            "page_number": 2,
+            "title": "3. Results and discussion"
+          },
+          {
+            "element_id": "b7b7bbec49bf1960cb196aab4d5d46ef3ad16477b7b11ddcd96ca114028b8417",
+            "level": 2,
+            "page_number": 12,
+            "title": "4. Conclusion"
+          },
+          {
+            "element_id": "f077104fd6cb6f6787caec75ee672606d546eb949364be38b14b75b0c0123b51",
+            "level": 2,
+            "page_number": 13,
+            "title": "Recommendation"
+          },
+          {
+            "element_id": "73bcd2373d43948dd551a4876b4ca896e85ab4ee1033a87371ab87ea6de5766e",
+            "level": 2,
+            "page_number": 13,
+            "title": "Compliance with ethical standards Acknowledgments"
+          },
+          {
+            "element_id": "73ea7530d25baf58fea3b8eeb2b3968a6af8481bc3e82f05f9718bfa62cd3341",
+            "level": 2,
+            "page_number": 13,
+            "title": "References"
+          }
+        ],
+        "element_id": "c655cdafd046d3be3c507225e001a462273aba215032d6b85e1ddfc241c8c0f1",
+        "level": 1,
+        "page_number": 1,
+        "title": "Bulacan capitol building: A reconnaissance survey of art deco heritage structure designed by Arch. Juan M. Arellano"
+      }
+    ],
+    "elements_count": 133,
+    "vlm_image_desc_tags": 23,
+    "markdown_len": 29020,
+    "file_id": "862b0f264f38411bb8264c84aad550be",
+    "job_id": "c582e9712aed4eeb80569b9e6a968945"
+  },
+  {
+    "i": 7,
+    "status": "ok",
+    "title": "The Transformation of Early Chinese Comics in the Context of Art Deco",
+    "local": "data/pdfs_extra/e06.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 14,
+    "title_tree": [
+      {
+        "children": [
+          {
+            "element_id": "ac43cf2a2666b3ee900a08f33f92d1b70e37616abfc0c0acb7f2cdea4d636ad6",
+            "level": 2,
+            "page_number": 1,
+            "title": "Wen Wang"
+          },
+          {
+            "element_id": "40e28e3a1853fff0790a7c838cfce4b0b022a0a2e6a08513168eaf4180750804",
+            "level": 2,
+            "page_number": 1,
+            "title": "Abstract"
+          },
+          {
+            "element_id": "97b5c28f1bf0e0489e60bbec4fc102ed83b459dc6adc73159d2e2e69bcfbf7f3",
+            "level": 2,
+            "page_number": 1,
+            "title": "Keywords"
+          },
+          {
+            "element_id": "2e6516b30030d36b2d309ddc061a35f44a1e6d6dc0bbd373d073b7bfdf1cb9d2",
+            "level": 2,
+            "page_number": 1,
+            "title": "1. Introduction"
+          },
+          {
+            "element_id": "c5fa4028ab501a8a9ca1fcfa95cfe5b19db97238f30b78c95c84ac12084f4e99",
+            "level": 2,
+            "page_number": 2,
+            "title": "2. The Rise of the Exotic Art Deco Style and a Preliminary Exploration of Its Localization in China"
+          },
+          {
+            "element_id": "c87e9e34d39f84ca93ac8eb40d90ad6c92c126c731cfdc884d6abb53c226834e",
+            "level": 2,
+            "page_number": 3,
+            "title": "3. The Interactive Generation and Local Innovation of Chinese and Western Comics in the Art Deco Field"
+          },
+          {
+            "element_id": "1272518f042a02c81c918896a9a450367d3051887dc9c651701f412df4b708fe",
+            "level": 2,
+            "page_number": 10,
+            "title": "4. The Transformation of Art Deco-Style Comics and the Construction of Chinese Modern Urban Culture"
+          },
+          {
+            "element_id": "680b3fdfa043bc0ad248ae9f9b4c95883760780b367c7a00aa2ea90038788b28",
+            "level": 2,
+            "page_number": 12,
+            "title": "5. Conclusion"
+          },
+          {
+            "element_id": "e561f2b003c73dae48a32de4cd103f64ffed0c1fb011614f2012aaffc0d2f34c",
+            "level": 2,
+            "page_number": 13,
+            "title": "Acknowledgements"
+          },
+          {
+            "element_id": "8a7f36e2525d82934323241e941c1b8cf8bd4183f62cbee7558075c3223c03c5",
+            "level": 2,
+            "page_number": 13,
+            "title": "Conflicts of Interest"
+          },
+          {
+            "element_id": "878487d45fcfc724546a67013ab9ba885362c31f9654657374f30a9ec8fb3de2",
+            "level": 2,
+            "page_number": 13,
+            "title": "References"
+          }
+        ],
+        "element_id": "f842afff6ba3ac178fd64e47f849f4df43bec6e43f6ddd8b2010f21c397c00d2",
+        "level": 1,
+        "page_number": 1,
+        "title": "The Transformation of Early Chinese Comics in the Context of Art Deco"
+      }
+    ],
+    "elements_count": 139,
+    "vlm_image_desc_tags": 11,
+    "markdown_len": 38670,
+    "file_id": "b80fe9b39ec74c8f85ad44b59dabea19",
+    "job_id": "b805095685fc4c0f80f2804216fa38d3"
+  },
+  {
+    "i": 8,
+    "status": "ok",
+    "title": "Langgam Art Deco pada Desain Interior Maison Teraskita Bandung",
+    "local": "data/pdfs_extra/e29.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 6,
+    "title_tree": [
+      {
+        "children": [
+          {
+            "element_id": "539e9d31769f1b9f690dc920a8a5b2f74c225452191832cda4edc790ed4397c8",
+            "level": 2,
+            "page_number": 1,
+            "title": "Agus Dody Purnomo"
+          },
+          {
+            "element_id": "ab0b98880d07da26abcbce7005b743522b111315b82f1108b5a9e4545fa41f1a",
+            "level": 2,
+            "page_number": 1,
+            "title": "Devina Sastrawinata"
+          },
+          {
+            "element_id": "e1ab8d004cad2a4f6dd295bd8575cdad43c77b23aeb9b90199e73b68cfc99499",
+            "level": 2,
+            "page_number": 1,
+            "title": "Amelia Putri Dianty"
+          },
+          {
+            "element_id": "0da514fa1052063b33fc348fbb86635a32ce425ac36063b09af13a775fbcfe78",
+            "level": 2,
+            "page_number": 1,
+            "title": "ABSTRAK"
+          },
+          {
+            "element_id": "15f8fe6255204fad5a7521b699df891ce0f49a0b02c49ce8debc26180da60eb5",
+            "level": 2,
+            "page_number": 1,
+            "title": "PENDAHULUAN"
+          },
+          {
+            "element_id": "ef0a23b97d10c4ccea93813ac87fa89777354e9a253e6e5d29e3d90947e9f74d",
+            "level": 2,
+            "page_number": 2,
+            "title": "METODE PENELITIAN"
+          },
+          {
+            "element_id": "5c7d649584c41e89d4c80f780e0a077be4cc13a930a06d38d88e7618716a1f90",
+            "level": 2,
+            "page_number": 2,
+            "title": "HASIL DAN PEMBAHASAN"
+          },
+          {
+            "element_id": "8a40b2f772eb92d7c143b381dee3368fe3faf3393c1c957c436b8edae6f59931",
+            "level": 2,
+            "page_number": 2,
+            "title": "Art Deco Sebagai Citra Interior Hotel"
+          },
+          {
+            "element_id": "a70500e71b807ad7e7392f4bfe23953085e17652cd39487a47e6bb63dfad7731",
+            "level": 2,
+            "page_number": 4,
+            "title": "Art Deco Sebagai Unsur Kesinambungan"
+          },
+          {
+            "element_id": "ef67594b70ad0b005de7678d86238403742053cb44f1d57369b88caa9f077e7b",
+            "level": 2,
+            "page_number": 6,
+            "title": "KESIMPULAN"
+          },
+          {
+            "element_id": "09bd70567888860abcb3265a2e93fefb895e3a9043b79f2a006e1cc6f77d49bf",
+            "level": 2,
+            "page_number": 6,
+            "title": "DAFTAR PUSTAKA"
+          }
+        ],
+        "element_id": "61247288480b015eba2a5d8f534bb4fe7fe2120bb5c62f69d1dd5bb7ef3d6059",
+        "level": 1,
+        "page_number": 1,
+        "title": "LANGGAM ART DECO PADA DESAIN INTERIOR MAISON TERASKITA BANDUNG"
+      }
+    ],
+    "elements_count": 108,
+    "vlm_image_desc_tags": 11,
+    "markdown_len": 27294,
+    "file_id": "1b177a61c5484e188858150c7ed27dee",
+    "job_id": "c3e9715e2db54238b8c616dd53870630"
+  },
+  {
+    "i": 9,
+    "status": "ok",
+    "title": "Interior Revitalization of Indonesian National Building Gresik with Art Deco Themed Damar Kurung",
+    "local": "data/pdfs_extra/e32.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 11,
+    "title_tree": [
+      {
+        "children": [
+          {
+            "element_id": "7873ff9346d43325b16a7108fe985ff9319cb8a787279b627f2e22346e3417c2",
+            "level": 2,
+            "page_number": 1,
+            "title": "ABSTRACT"
+          },
+          {
+            "element_id": "10387b96df944e66a8223261261851d52694ffde3c5feed7337b83ff2d614a8e",
+            "level": 2,
+            "page_number": 1,
+            "title": "KEYWORDS"
+          },
+          {
+            "element_id": "cea385cf8b5fa602ad84ed0bf3d7edd153b0b2a07c1ca226f85d99364d2c7e91",
+            "level": 2,
+            "page_number": 1,
+            "title": "1. Introduction"
+          },
+          {
+            "element_id": "87b294d2912b01c40abc5f17789ea444589d951379fce2b991528bcd50d4ae14",
+            "level": 2,
+            "page_number": 2,
+            "title": "2. Method"
+          },
+          {
+            "element_id": "170419966ed1d58608a680cf7e495b1e8dddb98f9b8f570d5a2331c2a3c87702",
+            "level": 2,
+            "page_number": 3,
+            "title": "3. Results and Discussion."
+          },
+          {
+            "children": [
+              {
+                "element_id": "40cf36be045e5fcfd2476c93e6f5d61e9f3a6da99f8118b917871082a6afd738",
+                "level": 3,
+                "page_number": 3,
+                "title": "· Satge"
+              },
+              {
+                "element_id": "20c28391b559891eeb6edc9d4ccaf4c91ebec906d8f3acfdde0309c181630021",
+                "level": 3,
+                "page_number": 3,
+                "title": "· Make-Up Room"
+              },
+              {
+                "element_id": "5f5dc508a9da70085146a1a59f240e0eefc8aeaed9f9494accfe41e68b751bf9",
+                "level": 3,
+                "page_number": 3,
+                "title": "• Backstage"
+              },
+              {
+                "element_id": "6725a48eb803acc1315937de08912f6d8f74805c76c19deebab5d86ece407817",
+                "level": 3,
+                "page_number": 4,
+                "title": "· Control Room"
+              }
+            ],
+            "element_id": "2cb8c3346e23e0f152b5bc860f804c2c356e988e28765cffdba56ec430ebd334",
+            "level": 2,
+            "page_number": 3,
+            "title": "• Auditorium"
+          },
+          {
+            "element_id": "2f2ec945e4fe7c8b412590dd4759d527c8cd4e7e32583bc6a2824484dcf4e13c",
+            "level": 2,
+            "page_number": 11,
+            "title": "4. Conclusion"
+          },
+          {
+            "element_id": "0e99b1b0c7bdcadd2b1ba35a36e8698b98d8b281adc2eca615c077d7c63f80bb",
+            "level": 2,
+            "page_number": 11,
+            "title": "References"
+          }
+        ],
+        "element_id": "8da07f9ecbf5d8d38649b52682ff291aabb0e9f277ef29a2d7751d36cde139ff",
+        "level": 1,
+        "page_number": 1,
+        "title": "Interior revitalization of Indonesian National Building Gresik with art deco themed Damar Kurung"
+      }
+    ],
+    "elements_count": 144,
+    "vlm_image_desc_tags": 29,
+    "markdown_len": 41387,
+    "file_id": "74b33d35df2949319150d23be5d557fe",
+    "job_id": "109b524267ed4d52a1124d48ce7c2c0b"
+  },
+  {
+    "i": 10,
+    "status": "ok",
+    "title": "Eksplorasi Karakteristik Art deco di Kota Bandung sebagai Inspirasi Desain Interior Lobi Hotel dengan Pendekatan Eklektik",
+    "local": "data/pdfs_extra/e36.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 12,
+    "title_tree": [
+      {
+        "children": [
+          {
+            "element_id": "d7592feb0cd92cecad8458bbaa757e01da0a63a737c4a01c6f3d4b1288cd11f2",
+            "level": 2,
+            "page_number": 1,
+            "title": "Devi Zahrah Zahirah*"
+          },
+          {
+            "element_id": "d14a84fe5d7bb4a2e79f321b71d88cc0c60b09b80d341bac0ef0afb30d0bcfb3",
+            "level": 2,
+            "page_number": 1,
+            "title": "Anwar Subkiman"
+          },
+          {
+            "element_id": "03c8dd1a18f2f574567315d204232535731ee456cf0520da4ed2ed1469137d1a",
+            "level": 2,
+            "page_number": 1,
+            "title": "Abstrak"
+          },
+          {
+            "element_id": "f4e6534fc70e4c303e7eb95ff21c1eb98bd304bd356b6343ed72f13d78dd1054",
+            "level": 2,
+            "page_number": 1,
+            "title": "Abstract"
+          },
+          {
+            "element_id": "b557cc0b5e53ee0283042093ce92e1185363e3ddbc2c400a5e9f9ff3340de63d",
+            "level": 2,
+            "page_number": 2,
+            "title": "Pendahuluan"
+          },
+          {
+            "children": [
+              {
+                "element_id": "b04761f56da8b1cfc5d88be6d86ddc0f613b674bc8212f0673d5df8a20d11854",
+                "level": 3,
+                "page_number": 4,
+                "title": "Hasil dan Pembahasan"
+              },
+              {
+                "element_id": "c187cdad7e5f18d4e66e603494581eb0d30ec1043a46ce8b32362e811321aa08",
+                "level": 3,
+                "page_number": 4,
+                "title": "Bangunan-bangunan Art Deco di Kota Bandung"
+              }
+            ],
+            "element_id": "3eb18d6932a16b7482d71fee6f2dd20b805b7a2a5dc24ff98642fdc2d9e030f3",
+            "level": 2,
+            "page_number": 3,
+            "title": "Metode"
+          },
+          {
+            "children": [
+              {
+                "element_id": "65612f45da5d4b3da2d31323f2ae3f5e12875e7c4d39e1796ae4a20a0e9279e7",
+                "level": 3,
+                "page_number": 5,
+                "title": "Vila Isola (1933)"
+              },
+              {
+                "element_id": "9571f786daac57f6551ad1fe7882ce85fa3de2407733b54824e5a65522291c6b",
+                "level": 3,
+                "page_number": 6,
+                "title": "Kepala Kolom"
+              },
+              {
+                "element_id": "a42ec950cdb8aa3c1daedd2cc30345acdfb3073fc5f18014a00b9ed947f2ee77",
+                "level": 3,
+                "page_number": 7,
+                "title": "Kaca Patri"
+              },
+              {
+                "element_id": "e6279de957c13430633b4dd4b3decdeb599b4b4f22e901a7a9525cef293d29d3",
+                "level": 3,
+                "page_number": 7,
+                "title": "Motif Lantai"
+              },
+              {
+                "element_id": "bab1728856c72ede22c6307fa5714472d69079c291a9162aa71882bf70cb4962",
+                "level": 3,
+                "page_number": 7,
+                "title": "Bentuk Ornamen Eksterior"
+              },
+              {
+                "element_id": "a216b42115d0168e12c5719dd48fe66791bb23afd88af47421f6e3662b887fd7",
+                "level": 3,
+                "page_number": 8,
+                "title": "Penerapan Elemen Art Deco di Kota Bandung pada Interior Lobi Hotel"
+              }
+            ],
+            "element_id": "d2049d156ccfdf1b95bedf5791a68a115f5192e99c5518de65d743f71b1ea048",
+            "level": 2,
+            "page_number": 4,
+            "title": "Bioskop Majestic (1925)"
+          },
+          {
+            "element_id": "b2c400b6b89fe8bf683647df413d4958924aeb754b0822efb0dea1dcd0ab76c7",
+            "level": 2,
+            "page_number": 11,
+            "title": "Kesimpulan"
+          },
+          {
+            "element_id": "1a409587986b9703f6f14f7ff5f58426a337ebe4ad3b3105aedc76a407d0335e",
+            "level": 2,
+            "page_number": 11,
+            "title": "Daftar Pustaka"
+          }
+        ],
+        "element_id": "0eae773965e0c2933f145827322e833b02e1a59ab79c27dcc862f33b649f1020",
+        "level": 1,
+        "page_number": 1,
+        "title": "Eksplorasi Karakteristik Art Deco di Kota Bandung sebagai Inspirasi Desain Interior Lobi Hotel dengan Pendekatan Eklektik Exploring Art Deco Characteristics in Bandung City as an Inspiration for Hotel Lobby Interior Design with an Eclectic Approach"
+      }
+    ],
+    "elements_count": 138,
+    "vlm_image_desc_tags": 14,
+    "markdown_len": 31115,
+    "file_id": "ea8ff090f42549d1bb55936f244ba8b1",
+    "job_id": "ae1430636a204539938e5bf0980be2e8"
+  },
+  {
+    "i": 11,
+    "status": "ok",
+    "title": "FEMALE FIGURES IN THE ART DECO STYLE: AN ANALYSIS OF GRAPHIC ART IN PERIODICALS FROM LVIV, WESTERN EUROPE, AND THE USA (1919–1939)",
+    "local": "data/pdfs_extra/e09.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 8,
+    "title_tree": [
+      {
+        "element_id": "76b1ab4f0e6577cfde485a2dc5127840c79345d5c84782b7ecd88ff460789873",
+        "level": 1,
+        "page_number": 1,
+        "title": "аспирант, ас意想不到 киф epidри візуального дизайну і мистецумва"
+      },
+      {
+        "children": [
+          {
+            "element_id": "1253ab919300dab49e2b22e86916a4646a33b6218a7e3771bb70754904423c12",
+            "level": 2,
+            "page_number": 1,
+            "title": "FEMALE FIGURES IN THE ART DECO STYLE: AN ANALYSIS OF GRAPHIC ART IN PERIODICALS FROM LVIV, WESTERN EUROPE, AND THE USA (1919-1939)"
+          },
+          {
+            "element_id": "8dba0556fc7a346dc59e229e81a6475086ebb0d441f663cde5e646fc807dfa57",
+            "level": 2,
+            "page_number": 7,
+            "title": "CПИCOK BИKOPNCTaHIX ДЖPEJI"
+          },
+          {
+            "element_id": "46e183a635e20b9911de2f138cdd4e2820f055e4dbc9430613b5777088e6829f",
+            "level": 2,
+            "page_number": 7,
+            "title": "REFERENCES"
+          }
+        ],
+        "element_id": "509f17c0848ba011732d2aaae9b93e70237c0314f65c8b2c659eec5f4cb711c2",
+        "level": 1,
+        "page_number": 1,
+        "title": "ЖІІОЧІ ОБРАЗИ В СТИЛІ АР ДЕКО: АНАЛІЗ ГРАФІКИ ПЕРІОДИЧНИХ ВИДАНЬ ЛІВОВА, ЗАХІДНОї ЊЕРОПИИ ТА США (1919–1939)"
+      }
+    ],
+    "elements_count": 140,
+    "vlm_image_desc_tags": 10,
+    "markdown_len": 34323,
+    "file_id": "d01e489a6a5b43438c3033a9e72ec597",
+    "job_id": "9fdef33a483549ce8623b6c3b3830aca"
+  },
+  {
+    "i": 12,
+    "status": "ok",
+    "title": "STUDI LITERATUR : HUBUNGAN SEJARAH PERKEMBANGAN ART DECO DENGAN DUNIA FASHION",
+    "local": "data/pdfs_extra/e11.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 7,
+    "title_tree": [
+      {
+        "children": [
+          {
+            "element_id": "f8ab7088b7e115fe089d5d822bfa36b3829193de0bdd7d4fbd2ff2a77bb16921",
+            "level": 2,
+            "page_number": 1,
+            "title": "Kata Kunci: Art Deco, Fashion, Desainer, Sejarah"
+          },
+          {
+            "element_id": "6d9ed0e40b3991f4090b4f286f5937d06c9ecf17fb88510dbab3b119cb7b7778",
+            "level": 2,
+            "page_number": 1,
+            "title": "I. PENDAHULUAN"
+          },
+          {
+            "element_id": "51e06799416b222111f8b4d6dc66aab0b160af10fb58acefc3f54721263a1793",
+            "level": 2,
+            "page_number": 2,
+            "title": "II. METODE PENELITIAN"
+          },
+          {
+            "children": [
+              {
+                "element_id": "2d53c25784a8880150e4575c6e99897416c58b5f071e84ac5c44ab96d5c17d7b",
+                "level": 3,
+                "page_number": 2,
+                "title": "A. Sejarah Art Deco"
+              },
+              {
+                "element_id": "39e5e5b4f97c4b2c16a465cd79147f9cf9b8aa35b75ae04fd3766fc9e2305e92",
+                "level": 3,
+                "page_number": 3,
+                "title": "B. Konsep Art Deco"
+              },
+              {
+                "element_id": "adc38b3f91ab9f05a16ef589519f4c9f41fa17fe63bcbe0131bc488ccacf0bcc",
+                "level": 3,
+                "page_number": 3,
+                "title": "C. Art Deco dan Fashion"
+              },
+              {
+                "element_id": "f6b6be10a5db63260f6204b6ff27a23ac54aebbc8f24e9442d1dcc6e100768a0",
+                "level": 3,
+                "page_number": 4,
+                "title": "D. Karakteristik Fashion Art Deco"
+              }
+            ],
+            "element_id": "d1d1b4c9282e81ed84a7ec2375f89c9f6f55f764eb0423422550c8ff42949895",
+            "level": 2,
+            "page_number": 2,
+            "title": "III. PEMBAHASAN"
+          },
+          {
+            "element_id": "e2c8c4975d22c7a133ae3704b5876b85fb09ed3b697c000faa7cd71f04bf8b2f",
+            "level": 2,
+            "page_number": 6,
+            "title": "IV. SIMPULAN"
+          },
+          {
+            "element_id": "7f55862d6ef7d715912d071428fa6291662b0d134887fdf92a55c721af040be0",
+            "level": 2,
+            "page_number": 7,
+            "title": "V. SARAN"
+          },
+          {
+            "element_id": "4dba16cff496016defb621eaf5e57989e5a0ce8b90a122ce01b718dbec47156f",
+            "level": 2,
+            "page_number": 7,
+            "title": "DAFTAR PUSTAKA"
+          }
+        ],
+        "element_id": "3bb98c7d13c0522d89f2d3c33bba96bb3900809be63e607641bd020bac3a5b98",
+        "level": 1,
+        "page_number": 1,
+        "title": "STUDI LITERATUR : HUBUNGAN SEJARAH PERKEMBANGAN ART DECO DENGAN DUNIA FASHION"
+      }
+    ],
+    "elements_count": 104,
+    "vlm_image_desc_tags": 11,
+    "markdown_len": 25487,
+    "file_id": "1a55d46087894c2e9d1d4da5b02a4973",
+    "job_id": "bec52c758def4f6ab6d6deffd1fcffd9"
+  },
+  {
+    "i": 13,
+    "status": "ok",
+    "title": "Art Deco in Estonian and Latvian Graphic Design Journals",
+    "local": "data/pdfs/13.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 22,
+    "title_tree": [
+      {
+        "children": [
+          {
+            "element_id": "4b01ec09dda6ddf21cb8c8d57ca7eedd174edb074591ef5e38a2acef9a6b105e",
+            "level": 2,
+            "page_number": 1,
+            "title": "Merle Talvik"
+          },
+          {
+            "element_id": "f3fafdcbb48140fe28c79028687c30d2ff2ce2c812f9f347739dc9af1cbbfc5e",
+            "level": 2,
+            "page_number": 1,
+            "title": "Abstract"
+          },
+          {
+            "element_id": "a6974cdcaafcb06f43b369c500ec34fdc9cfa219f2c6b8f45bc1b7ee63e60270",
+            "level": 2,
+            "page_number": 1,
+            "title": "INTRODUCTION"
+          },
+          {
+            "element_id": "cf85a65dd0e21e41ad1eb43e9451f9465fc68f5fd774f57879fdd1d0f3885c81",
+            "level": 2,
+            "page_number": 3,
+            "title": "THE DEVELOPMENT OF NATIONAL GRAPHIC DESIGN IN ESTONIAN WRITTEN PRESS"
+          },
+          {
+            "element_id": "63c6ebd01f4860fcac89c895713079ec3b039c50ec11d3438eaf37bad68bc8ba",
+            "level": 2,
+            "page_number": 5,
+            "title": "COMPARISON OF ESTONIAN AND LATVIAN GRAPHIC DESIGN JOURNALS"
+          },
+          {
+            "element_id": "3a9d2c73a54c03e3fa994185566986dd76babc4807bae06566849a8484ddd4d5",
+            "level": 2,
+            "page_number": 19,
+            "title": "CONCLUSION"
+          },
+          {
+            "element_id": "b1a812f5289811362ec19370a441471b8d0a84e6c13c112d764830e647730615",
+            "level": 2,
+            "page_number": 20,
+            "title": "References"
+          }
+        ],
+        "element_id": "1820713450aa389c62a71f1c55f6900c25b399731829885188eba612e63e0d02",
+        "level": 1,
+        "page_number": 1,
+        "title": "ART DECO IN ESTONIAN AND LATVIAN GRAPHIC DESIGN JOURNALS"
+      }
+    ],
+    "elements_count": 146,
+    "vlm_image_desc_tags": 11,
+    "markdown_len": 39496,
+    "file_id": "f58b9b5a30d046948f1dd93e145569f4",
+    "job_id": "8313f89ebf754c1591aedbc6f4adb040"
+  },
+  {
+    "i": 14,
+    "status": "ok",
+    "title": "Consuming the image of “Japan” in British Art Deco fashion",
+    "local": "data/pdfs_extra/e12.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 5,
+    "title_tree": [
+      {
+        "children": [
+          {
+            "element_id": "024a02824046e8a2b7fadc05e9462d824c6b01e9fa4f32c644e9e811a1fb8a2a",
+            "level": 2,
+            "page_number": 1,
+            "title": "Abstract"
+          },
+          {
+            "element_id": "7a7bd485be22d6177a1eee07a98d984ef8a52f945ef96b0a987a6a8bf782a42f",
+            "level": 2,
+            "page_number": 1,
+            "title": "Keywords"
+          },
+          {
+            "element_id": "a89ed091f76b6ab0892ec9c1b76e0a9f8fdd5d691315a067fd1917e16eae804a",
+            "level": 2,
+            "page_number": 1,
+            "title": "Introduction"
+          },
+          {
+            "element_id": "8290b9af1422d0e2f51d0062b03d4107832a541a465bb3e53c1866ef74dbdc80",
+            "level": 2,
+            "page_number": 1,
+            "title": "Japanese Silk in Britain"
+          },
+          {
+            "children": [
+              {
+                "element_id": "16513a9b4f6e7c4e52892bf5eeb2d3e4a8e19930a5b4666589a8043932fbb827",
+                "level": 3,
+                "page_number": 2,
+                "title": "Kimono"
+              }
+            ],
+            "element_id": "b48730858a1279b03966503675742ec818c81c649e2c9fb9db7f919789ba43fd",
+            "level": 2,
+            "page_number": 2,
+            "title": "Ornamentalism in fashion"
+          },
+          {
+            "element_id": "30f91ec3a5f62cceb569482bd8eee95baf4e555461bf7ca9548e045920e2134f",
+            "level": 2,
+            "page_number": 3,
+            "title": "Japanese Umbrellas"
+          },
+          {
+            "element_id": "419cfb087c278c62aac550b702fea39e994a4ef05fe4021af04553a88a1ad6b8",
+            "level": 2,
+            "page_number": 4,
+            "title": "Conclusion"
+          },
+          {
+            "element_id": "e79719464ce1da4c2c2344dbfec1ff33737d0ba1f99c71f30cb1b7e224426730",
+            "level": 2,
+            "page_number": 5,
+            "title": "References"
+          },
+          {
+            "element_id": "e11fd4b5420e9bd5b5b4e015b8c33cf9812f2a4b3eaaef19bbf89efb8ac9d8f4",
+            "level": 2,
+            "page_number": 5,
+            "title": "Biographical note"
+          }
+        ],
+        "element_id": "cbe13e18c876d3892f37cf5c851496d694fc8fac6ceae954f88ca1b4f354cea5",
+        "level": 1,
+        "page_number": 1,
+        "title": "Consuming the image of \"Japan\" in British Art Deco fashion"
+      }
+    ],
+    "elements_count": 79,
+    "vlm_image_desc_tags": 4,
+    "markdown_len": 22891,
+    "file_id": "1af06d18d4e246a7828c93586c2c0bd9",
+    "job_id": "6b36690452014950bc68943e9f0b1cf3"
+  },
+  {
+    "i": 15,
+    "status": "ok",
+    "title": "Penerapan Gaya Art Deco pada Environmental Graphic Design di SMKN 15 Bandung",
+    "local": "data/pdfs_extra/e13.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 6,
+    "title_tree": [
+      {
+        "element_id": "06eebecd59b4279557dbb19a71800688c35a0faedd5183de217b8f1719e05846",
+        "level": 1,
+        "page_number": 1,
+        "title": "Penerapan Gaya Art Deco pada Environmental Graphic Design di SMKN 15 Bandung"
+      },
+      {
+        "element_id": "1d28593abbc8c738aeca87c27c00be539279da750cdd134a944f94fe92f36b04",
+        "level": 1,
+        "page_number": 1,
+        "title": "INFO ARTIKEL"
+      },
+      {
+        "children": [
+          {
+            "element_id": "06aab01cee14fa61a6d8e320445f05e42a09132857c16d62025ea42a6ce0b881",
+            "level": 2,
+            "page_number": 2,
+            "title": "1. Pendahuluan"
+          },
+          {
+            "children": [
+              {
+                "element_id": "48d4f0bc0f7a37225a47745ab15575e3763828189de339910a56239993fab384",
+                "level": 3,
+                "page_number": 2,
+                "title": "2.1 Persiapan"
+              },
+              {
+                "element_id": "86aa6fb3dba4060ad4818ffa00e0909e2d5c92722120b72db4d896d10e751c66",
+                "level": 3,
+                "page_number": 3,
+                "title": "2.2 Pelaksanaan"
+              }
+            ],
+            "element_id": "09cd1ae106d49b19d30fa817f9da86cb3cfff1b5f9b876c7f96c6e9089a189d4",
+            "level": 2,
+            "page_number": 2,
+            "title": "2. Metode Pelaksanaan"
+          },
+          {
+            "element_id": "3d7562e4ede7f986a7310f4ff3a719f477adb6cb505e5eceee3a7c50251236ae",
+            "level": 2,
+            "page_number": 4,
+            "title": "3. Analisa dan Hasil Kegiatan"
+          },
+          {
+            "element_id": "40478f668f6650d6960cd1310baee4995a88325357e706372528e02854b80556",
+            "level": 2,
+            "page_number": 6,
+            "title": "4. Kesimpulan dan Saran"
+          },
+          {
+            "element_id": "1f9bae67ebd349ca399791c2134b42f04279c8b6d48491deba4114be5b916a8d",
+            "level": 2,
+            "page_number": 6,
+            "title": "DAFTAR PUSTAKA"
+          }
+        ],
+        "element_id": "06e74a3c95058acfc5a99f92aa80f96dd87419b32368ea48a671a727a4f390ed",
+        "level": 1,
+        "page_number": 1,
+        "title": "ABSTRAK"
+      }
+    ],
+    "elements_count": 75,
+    "vlm_image_desc_tags": 8,
+    "markdown_len": 11242,
+    "file_id": "461c2f0a23dd4aceb3712b04911f86ed",
+    "job_id": "c8369f967cb543f089c81b9fb5040b12"
+  },
+  {
+    "i": 16,
+    "status": "ok",
+    "title": "ART DECO IN THE GRAPHICS OF UKRAINIAN PERIODICALS OF LVIV AND EUROPE IN THE INTERWAR PERIOD OF THE 20TH CENTURY: ZOOMORPHIC MOTIFS",
+    "local": "data/pdfs_extra/e14.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 10,
+    "title_tree": [
+      {
+        "children": [
+          {
+            "element_id": "ce369d827549fa208ecd8fb7f4894ab10711001c6a727af40f096627d1785799",
+            "level": 2,
+            "page_number": 4,
+            "title": "b) Title graphic header of the newspaper Ridna Shkola, Lviv, 1932"
+          },
+          {
+            "element_id": "8faa47cfda3364ec5339d6a90e072aaa0a64678241215b03e7645b96a2c6f6e3",
+            "level": 2,
+            "page_number": 10,
+            "title": "References:"
+          }
+        ],
+        "element_id": "74f33a0d476121464400076166fa4ae49ce393565d5c065cc1a13572229ec4a5",
+        "level": 1,
+        "page_number": 1,
+        "title": "ART DECO IN THE GRAPHICS OF UKRAINIAN PERIODICALS OF LVIV AND EUROPE IN THE INTERWAR PERIOD OF THE 20TH CENTURY: ZOOMORPHIC MOTIFS"
+      }
+    ],
+    "elements_count": 147,
+    "vlm_image_desc_tags": 14,
+    "markdown_len": 28301,
+    "file_id": "a76bb14115a6440d9eb131a9031bbc4f",
+    "job_id": "27665ba2074948369d3989912b23fcff"
+  },
+  {
+    "i": 17,
+    "status": "ok",
+    "title": "Mobilya tarihine genel bakış ve art deco",
+    "local": "data/pdfs_extra/e16.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 50,
+    "title_tree": [
+      {
+        "element_id": "0be2ade2d038399c113eac6c06514a21f0df833445b6a6d39535f24ef83bba00",
+        "level": 1,
+        "page_number": 1,
+        "title": "İSTANBUL KÜLTÜR UNIVERSİTESİ★ FEN BİLİMLERİ ENSTİTÜSÜ"
+      },
+      {
+        "element_id": "1c3c36afa26c81725e66e9500f59ed1846d2ad119167e211bab257970153ab78",
+        "level": 1,
+        "page_number": 2,
+        "title": "ÖNSÖZ "
+      },
+      {
+        "element_id": "c2cdf4481b4b22fcc4f50cf55be988e48731d52986d648560d201449141474e3",
+        "level": 1,
+        "page_number": 3,
+        "title": "İÇİNDEKİLER "
+      },
+      {
+        "element_id": "915187cd3f977bc820628893f3e6b0c2b0d2284c2328d42ac169c64f06aafec1",
+        "level": 1,
+        "page_number": 10,
+        "title": "MOBİLYA TARIHİNE GENEL BAKİŞ VE ART DECO"
+      },
+      {
+        "element_id": "62e6c02d32847ff87fef1c5f088489c857ca51d0ea6e2acc4f8e05e95d3034a9",
+        "level": 1,
+        "page_number": 10,
+        "title": "ÖZET"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "element_id": "e6c96f7d2f66fa9ac47b8b3932c754cd68b434352ab342d7c5795f4bfc0424d6",
+                "level": 3,
+                "page_number": 12,
+                "title": "1.1. Genel Tanim"
+              },
+              {
+                "element_id": "743b30f4532849660230f775c2de3afde9a2e5881675e3b981c48c23cd91ada3",
+                "level": 3,
+                "page_number": 13,
+                "title": "1.2. Tez Konusunun Tanimi"
+              }
+            ],
+            "element_id": "14c4c37c64f95d685f2163543f7bf8c8760455a5fed247d71b83fbb08e45e6d2",
+            "level": 2,
+            "page_number": 12,
+            "title": "1. GİRİŞ"
+          },
+          {
+            "children": [
+              {
+                "element_id": "6579ec0db3f05f336cdda11620ef6c3508c2583451ad2a13e27f489fc756f740",
+                "level": 3,
+                "page_number": 14,
+                "title": "2.1. Giris"
+              },
+              {
+                "element_id": "c44b9dfd6022006a7758b09054c979af10506bf3a3e637f3c8c7148d6c9eef92",
+                "level": 3,
+                "page_number": 14,
+                "title": "2.2. Anlam Olarak Mobilya"
+              },
+              {
+                "children": [
+                  {
+                    "element_id": "d7a8549965c6ca144b3007c8cfa48b549e0044b2a46e80ebf82378024c775d2b",
+                    "level": 4,
+                    "page_number": 15,
+                    "title": "2.3.1 Donati-Mekan İlişkisi"
+                  },
+                  {
+                    "element_id": "79bc8a98cd71e8566b38b1be0feaf5d2c186eed5c2ea3b7526a2b04b0b8df71c",
+                    "level": 4,
+                    "page_number": 16,
+                    "title": "2.3.2 Mekanin Görsel Algilonması"
+                  }
+                ],
+                "element_id": "a7897f2863241d45bd1b5fb00a688aac2ce9fa72394d8dce39cf4757d015834c",
+                "level": 3,
+                "page_number": 15,
+                "title": "2.3 Mobil运anın Yaşantımizdaki Yeri"
+              },
+              {
+                "element_id": "13b176ed3b43fbc3eba2737a9135566afd737d1317a0ed8cf697c98afafff848",
+                "level": 3,
+                "page_number": 19,
+                "title": "2.4 Ergonomi"
+              }
+            ],
+            "element_id": "d0853d6e56b636c05f294c0b77dc19ed39bf62a80c4695c103fd02b0260f2cd8",
+            "level": 2,
+            "page_number": 14,
+            "title": "2.MOBILYANIN TANIMI"
+          },
+          {
+            "element_id": "87a423e6fbd3618ff2d253dc7a64eb54f68cb4786acec8216256a33181aba8ed",
+            "level": 2,
+            "page_number": 21,
+            "title": "3.İLKÇAĞ VE MOBİLYA ANLAYİŞININ OLUŞMASI"
+          },
+          {
+            "children": [
+              {
+                "element_id": "36b9453b1e321143d9ff5c4d811e34740212463ebd5af846e1767ab8ce020751",
+                "level": 3,
+                "page_number": 22,
+                "title": "4.1 Giris :"
+              },
+              {
+                "children": [
+                  {
+                    "element_id": "54a8b79e4ebfc3efb39852c44d0a634fd21ddada3eb15d5dcd630634c80f433f",
+                    "level": 4,
+                    "page_number": 22,
+                    "title": "4.2.1 Çatalhøyük"
+                  },
+                  {
+                    "element_id": "51ecdbe6f80bd9084efbc338e7c529cb7a1ce1a6d03a9f100a57ac3d07b09259",
+                    "level": 4,
+                    "page_number": 24,
+                    "title": "4.2.2 Misir Mobilya Sanati"
+                  },
+                  {
+                    "element_id": "05630341ae692773f4f978b4502e2df24b56cdc36073ef86ddf76a4bf9979476",
+                    "level": 4,
+                    "page_number": 27,
+                    "title": "4.2.3 Mezopotamya Mobilya Sanati"
+                  },
+                  {
+                    "element_id": "329631ca72a65572161e1cd15221f6f0ea9a2f314e58f1350fedb1e0d244bd2f",
+                    "level": 4,
+                    "page_number": 29,
+                    "title": "4.2.4 Anadolu Mobilya Sanati"
+                  },
+                  {
+                    "element_id": "d3377c7d0fafacecfa7b66bb82af2d035879dd9ee619363104d9c4246ed2454e",
+                    "level": 4,
+                    "page_number": 30,
+                    "title": "4.2.5 Yunan Mobilya Sanati"
+                  },
+                  {
+                    "element_id": "cf2aa995c2b58c282c595f6f75a2d5c2b3bbfe853006952fd8bebf8ffa985c5b",
+                    "level": 4,
+                    "page_number": 32,
+                    "title": "4.2.6. Roma Mobilya Sanati"
+                  }
+                ],
+                "element_id": "48448283e98be7ea704b85ffff9a6840cb734a6a120c09fc12da6e8615e82851",
+                "level": 3,
+                "page_number": 22,
+                "title": "4.2 İlk Cağ Mobilya Sanatu"
+              },
+              {
+                "children": [
+                  {
+                    "element_id": "c8ebe338a773bf1db8a1364b59ddbe33ce66009dddbe99f69a1a4f9e0eaaaa36",
+                    "level": 4,
+                    "page_number": 33,
+                    "title": "4.3.1. Bizans Mobilya Sanati"
+                  },
+                  {
+                    "element_id": "76abae854c5c009bd36c1c59090b23f73b2eee664692e2e847f57d6ffed4915b",
+                    "level": 4,
+                    "page_number": 34,
+                    "title": "4.3.2. Türk Mobilya Sanati"
+                  },
+                  {
+                    "element_id": "9f7dee132b8c57aef01652cfa0f3dc234d8ae79d25fd043ad8810a94a2a5d423",
+                    "level": 4,
+                    "page_number": 36,
+                    "title": "3.3.3. Roman Mobilya Sanati"
+                  },
+                  {
+                    "element_id": "07ab4dc60eaea22c110202ce0ffeaab43db4bc732010fb1413c9830084300f84",
+                    "level": 4,
+                    "page_number": 37,
+                    "title": "4.3.4. Gotik Mobilya Sanati"
+                  }
+                ],
+                "element_id": "33dec820ed4144b28900e8b4631a06da9de9969d6230e884779375505370fb7e",
+                "level": 3,
+                "page_number": 33,
+                "title": "4.3. Ortaçaq Mobilya Sanati"
+              },
+              {
+                "element_id": "59cdb778748d5422f5aab9884cbbaf0cd1059dff406d34aebd9623c06c6ff673",
+                "level": 3,
+                "page_number": 39,
+                "title": "4.4. Rönesans Mobilya Sanati"
+              },
+              {
+                "children": [
+                  {
+                    "element_id": "8b38d7fb5c46a831e7dfd28fb7df5681411e5e9964f1590671dc3ea716f2df95",
+                    "level": 4,
+                    "page_number": 41,
+                    "title": "4.5.1. Barok Mobilya Sanati"
+                  },
+                  {
+                    "element_id": "3193e5b883a74abd742243ecb52eda6c054022f5458c4b47c705453d960f685b",
+                    "level": 4,
+                    "page_number": 44,
+                    "title": "4.5.2. Rokoko Mobilya Sanati"
+                  }
+                ],
+                "element_id": "15ab68ce5ae5b953f51de1b8d0fb8317073623a6557ca47a3f13d6354d43969b",
+                "level": 3,
+                "page_number": 41,
+                "title": "4.5. Barok ve Rokoko Mobilya Sanati"
+              },
+              {
+                "children": [
+                  {
+                    "element_id": "38762255614d83e88c55f4fadf7b1eee77b30325861c0c323e6b61bf502665d2",
+                    "level": 4,
+                    "page_number": 47,
+                    "title": "4.6.1 XVI. Louis Stili (1774-1793)"
+                  },
+                  {
+                    "element_id": "0e8228fe1f66e6f235db38cd735e139c4e1c902fa9813754e70e28e5643dac2e",
+                    "level": 4,
+                    "page_number": 48,
+                    "title": "4.6.2. Directoire Stili (1750-1830)"
+                  },
+                  {
+                    "element_id": "db96d917f373af5ea171df91998cb5e6b3619cfc5a3cdeb56702215141a2cc1a",
+                    "level": 4,
+                    "page_number": 49,
+                    "title": "4.6.3. Queen Anne Stili (1665-1714)"
+                  },
+                  {
+                    "element_id": "09f712912998155d617abb50e2d4dc0a44f0284369c4b885ccfd6eaaca735440",
+                    "level": 4,
+                    "page_number": 50,
+                    "title": "4.6.4. Georgian Stili (1714-1820)"
+                  },
+                  {
+                    "children": [
+                      {
+                        "element_id": "e923d19ab6597f39ef78ff361dbd9336f7da0bc178f2ddc004a9b33b7793e098",
+                        "level": 5,
+                        "page_number": 50,
+                        "title": "4.6.5.1. Thomas Chippendale (1718-1779)"
+                      }
+                    ],
+                    "element_id": "afa5ecdc99acc35eb51ed1466bb23f82c31b6c8bd1408593de5e204aedfbd029",
+                    "level": 4,
+                    "page_number": 50,
+                    "title": "4.6.5. Dört Büyükler Dönemi"
+                  }
+                ],
+                "element_id": "ba1e9a6a5a8d74d628737d0fef1bbc5a917fa09a719327ded040daa125ed2107",
+                "level": 3,
+                "page_number": 46,
+                "title": "4.6. Yeniçaq Mobilya Sanatu"
+              }
+            ],
+            "element_id": "c31c1202d1e9f6fb93c93a976b6d6a777b3b32cf578ae991942f6a277fc24378",
+            "level": 2,
+            "page_number": 22,
+            "title": "4.MOBILYANIN TARIHÇESINE GENEL BAKIŞ"
+          }
+        ],
+        "element_id": "7ee82eb75acaf140f769d871b2b7f49c74def9143657f1948ec7fb0423cfd496",
+        "level": 1,
+        "page_number": 11,
+        "title": "SUMMARY"
+      }
+    ],
+    "elements_count": 325,
+    "vlm_image_desc_tags": 30,
+    "markdown_len": 63976,
+    "file_id": "0a19323cd4034ef9a183e46eef40de33",
+    "job_id": "eab2771a90c94a13a8dd6da9ff731ae2",
+    "note": "parsed pages 1-50 of larger doc"
+  },
+  {
+    "i": 18,
+    "status": "ok",
+    "title": "The Participation of Russian Architects and Sculptors in Making the Art Deco Architecture in Serbia.",
+    "local": "data/pdfs/02.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 12,
+    "title_tree": [
+      {
+        "children": [
+          {
+            "element_id": "917ee5abdf3343fcfedb4b3a6cd1af85ee35a6b06d7872eb4275b6fe24d2f90e",
+            "level": 2,
+            "page_number": 9,
+            "title": "References"
+          }
+        ],
+        "element_id": "9374d562ed5055c1e13b4c4c53a24eb5b338bfe4ae2bca8af3b170badb89429a",
+        "level": 1,
+        "page_number": 1,
+        "title": "The Participation of Russian Architects and Sculptors in Making the Art Deco Architecture in Serbia"
+      }
+    ],
+    "elements_count": 138,
+    "vlm_image_desc_tags": 9,
+    "markdown_len": 43047,
+    "file_id": "c7eb96a0d7c54197aba238b22027e5e2",
+    "job_id": "520ba854768441ebb4594c2e925f4ac7"
+  },
+  {
+    "i": 19,
+    "status": "ok",
+    "title": "Art Deco: The Period, the Jewelry",
+    "local": "data/pdfs_extra/e17.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 9,
+    "title_tree": [
+      {
+        "children": [
+          {
+            "element_id": "43eeedb6067ca34c7487c3beb704cef5534c3cbb0ad5cc3df7428a2bc80461e1",
+            "level": 2,
+            "page_number": 1,
+            "title": "ABOUT THE AUTHOR"
+          },
+          {
+            "element_id": "fa91baa2404b1928f6dda82719de99c58199ab22bc75074325a3edf4bab580e2",
+            "level": 2,
+            "page_number": 1,
+            "title": "THE ORIGINS OF ART DECO"
+          },
+          {
+            "element_id": "adc9010b128e37fc32f236b22546478287ea62816ee300b098370645461f5ac7",
+            "level": 2,
+            "page_number": 3,
+            "title": "CHARACTERISTICS OF ART DECO JEWELRY"
+          },
+          {
+            "element_id": "7bd6cd5160d8b48849a9e42286e833ee6a0e8386442aedf7f0471a8efd66f4b8",
+            "level": 2,
+            "page_number": 5,
+            "title": "MATERIALS USED IN ART DECO JEWELRY"
+          },
+          {
+            "children": [
+              {
+                "element_id": "c6b731e3c00d8266e4461d5c409ce2b192c83715adf1e387513a01b9720770ec",
+                "level": 3,
+                "page_number": 8,
+                "title": "IMPORTANT DESIGNERS OF ART DECO JEWELRY"
+              }
+            ],
+            "element_id": "fe6fca2ce45cfe89ff0956de610a50d18050ebe47c3e689d3e50b9823659d872",
+            "level": 2,
+            "page_number": 7,
+            "title": "POPULAR TYPES OF ART DECO JEWELRY"
+          },
+          {
+            "element_id": "e31e9a28ba19ccd08bf7321089ba2e0fc8ecffcc498ddc29b0bf466ba7f45234",
+            "level": 2,
+            "page_number": 9,
+            "title": "CONCLUSION"
+          },
+          {
+            "element_id": "669ee1dc45cfb5142c93b2815b547920a9bef646eab78372b8bad439b2cb598e",
+            "level": 2,
+            "page_number": 9,
+            "title": "REFERENCES"
+          }
+        ],
+        "element_id": "13294b938021f360ac34e885e9d7c6eb5eb7731e638eed4bbbb29ef9fe88fbbe",
+        "level": 1,
+        "page_number": 1,
+        "title": "ART DECO: THE PERIOD, THE JEWELRY"
+      }
+    ],
+    "elements_count": 94,
+    "vlm_image_desc_tags": 9,
+    "markdown_len": 29008,
+    "file_id": "b861d97b323343ba8bd97895b18291e6",
+    "job_id": "570a9d89d4404caab78ffa4df0f5cd40"
+  },
+  {
+    "i": 20,
+    "status": "ok",
+    "title": "Masterpieces of Jeweller's Art in the Egyptian Style Made by Cartier in the Period of Art Deco",
+    "local": "data/pdfs_extra/e19.pdf",
+    "vlm_mode": "vlm",
+    "ocr_enabled": true,
+    "schema": "1.4.0",
+    "pages": 3,
+    "title_tree": [
+      {
+        "children": [
+          {
+            "element_id": "ac667d7d5c59aa2de58b1691920b56cbd883d75ad94e20d81e5cdefc7eea098d",
+            "level": 2,
+            "page_number": 1,
+            "title": "I. INTRODUCTION"
+          },
+          {
+            "element_id": "14bd330e3bebdb510b5417c1445e849a2459916d4eeef1a7c1e5b9d834eda71c",
+            "level": 2,
+            "page_number": 1,
+            "title": "II. EGYPTOMANIA: THE CULTURAL-HISTORICAL CONTEXT"
+          },
+          {
+            "element_id": "6ed46b7e192ce0ff85dd2d32328fe8e4e4ab32fe2138049a4db9bb6b56307276",
+            "level": 2,
+            "page_number": 2,
+            "title": "III. THE EGYPTIAN STYLE IN THE PREVIOUS EPOCHS"
+          },
+          {
+            "element_id": "6049b0bd6cde92e6aa5d4fbc9b8bf9cd0d0fd0b0c3dd8d8a85a44806f83eec58",
+            "level": 2,
+            "page_number": 2,
+            "title": "IV. EGYPTIANESQUE MOTIFS AND DESIGNS OF ART DECO JEWELLERY"
+          },
+          {
+            "element_id": "a8dcc68fab0d912c00ffd013e377d26fdcc6615f9d0469017f7581f29e9ac579",
+            "level": 2,
+            "page_number": 3,
+            "title": "V. EXAMPLES"
+          },
+          {
+            "element_id": "8ce87261ac71388957503b91ae0ff9ee09e64a19c5cc2f5466a4893fa7dee918",
+            "level": 2,
+            "page_number": 3,
+            "title": "VI. CONCLUSION"
+          },
+          {
+            "element_id": "3922306923a30ed42e71fc19ee94a864a7f8dd301dc9930c545abb4ec7e1b9ad",
+            "level": 2,
+            "page_number": 3,
+            "title": "REFERENCES"
+          }
+        ],
+        "element_id": "4c704f0bf8ee7980b41087ecc3f046f8d062b27fe0acb213e9ec6dc2aec7def9",
+        "level": 1,
+        "page_number": 1,
+        "title": "Masterpieces of Jeweller's Art in the Egyptian Style Made by Cartier in the Period of Art Deco"
+      }
+    ],
+    "elements_count": 59,
+    "vlm_image_desc_tags": 3,
+    "markdown_len": 17036,
+    "file_id": "8a1540f44da64347b6ff5a84d2ca288d",
+    "job_id": "a1fe5616c31c446ba0c47f1f30a783de"
+  }
+]
