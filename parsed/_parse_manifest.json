@@ -1,0 +1,38 @@
+[
+  {
+    "data_id": "p01",
+    "state": "done",
+    "err_msg": "",
+    "page_start": 1,
+    "page_end": 153,
+    "full_zip_url": "https://cdn-mineru.openxlab.org.cn/pdf/2026-12-06/ca3031b0-f848-42e6-9077-1ec9f06d0957.zip",
+    "dir": "C:\\Users\\TJW\\Desktop\\装饰艺术运动\\01_OwenJones_The_Grammar_of_Ornament_1856\\API_VLM_OCR\\part01_0001-0153"
+  },
+  {
+    "data_id": "p02",
+    "state": "done",
+    "err_msg": "",
+    "page_start": 154,
+    "page_end": 306,
+    "full_zip_url": "https://cdn-mineru.openxlab.org.cn/pdf/2026-12-06/95f38d43-4ad4-4e43-ad08-ef61edbf5303.zip",
+    "dir": "C:\\Users\\TJW\\Desktop\\装饰艺术运动\\01_OwenJones_The_Grammar_of_Ornament_1856\\API_VLM_OCR\\part02_0154-0306"
+  },
+  {
+    "data_id": "p03",
+    "state": "done",
+    "err_msg": "",
+    "page_start": 307,
+    "page_end": 459,
+    "full_zip_url": "https://cdn-mineru.openxlab.org.cn/pdf/2026-12-06/d1da53b2-9be6-42de-94cc-ac9a31e842cf.zip",
+    "dir": "C:\\Users\\TJW\\Desktop\\装饰艺术运动\\01_OwenJones_The_Grammar_of_Ornament_1856\\API_VLM_OCR\\part03_0307-0459"
+  },
+  {
+    "data_id": "p04",
+    "state": "done",
+    "err_msg": "",
+    "page_start": 460,
+    "page_end": 612,
+    "full_zip_url": "https://cdn-mineru.openxlab.org.cn/pdf/2026-12-06/06eac192-3ba6-48c5-8add-e7a710485380.zip",
+    "dir": "C:\\Users\\TJW\\Desktop\\装饰艺术运动\\01_OwenJones_The_Grammar_of_Ornament_1856\\API_VLM_OCR\\part04_0460-0612"
+  }
+]
