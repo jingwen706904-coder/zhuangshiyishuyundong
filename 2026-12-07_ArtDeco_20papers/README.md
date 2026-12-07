@@ -87,9 +87,29 @@
 - `output/README.md`：本报告
 
 **本目录结构（推送到仓库后）**：
-- `README.md`：本报告
+- `README.md`：本报告（**第一轮：结构与内容分析**）
+- `deep_read/README.md`：**第二轮：深度精读报告**（79 页，知识库「知识蒸馏系统」方法论版，含证据台账与验证级联）
 - `parsed/NN.md`：20 篇 VLM 解析 Markdown
 - `parsed_json/NN.json`：xParse API 原始 JSON（含元素、标题树、页面元数据）
 - `analysis/NN_analysis.md`：20 篇结构与内容分析
+- `analysis_batches/batch1~4.md`：20 篇全量精读笔记（101 条带页码主张）
+- `analysis_batches/paged/NN_paged.md`：20 份带 `[PDF p.N]` 页码全文（精读可追溯底本）
 - `metadata/`：选文元数据、解析统计、VLM 解析配置
-- `tools/`：可复现脚本（OpenAlex 检索 + xParse VLM 解析）
+- `tools/`：可复现脚本（OpenAlex 检索 + xParse VLM 解析 + Markdown→DOCX 排版）
+
+---
+
+## 七、第二轮：深度精读（2026-12-07 增补）
+
+第一轮回答"这 20 篇在讲什么"；第二轮回答"每一篇能撑住多重的结论、能不能被引用"。
+
+- **入口**：[`deep_read/README.md`](deep_read/README.md)
+- **主交付物**：`deep_read/ArtDeco_20篇深度精读报告.docx` / `.pdf` / `.md`（79 页）
+- **方法**：按本地知识库「知识蒸馏系统」的知识元字段、证据契约（`sources[].location/original_quotes/evidence_ref`）、`claim` 六类型、`evidence_status` 五值、L1–L7 验证级联执行
+- **关键结论**：
+  1. "装饰艺术"不是统一风格，而是后世建构的术语（四篇异法同归，通行化迟至 1966 年）
+  2. 地方化受四重约束且有优先序：造价 > 气候 > 材料 > 身份
+  3. 印刷媒介中的几何化首先是单色/低预算的技术解法
+  4. 装饰艺术遗产是**有筛选偏好**的记忆装置（纳入殖民建筑、排除后殖民日常建筑）
+  5. 本批中位证据状态为 `partially_verified`，写作时不可当 `source_backed` 使用
+- **证据台账**：`externally_verified` 1 / `source_backed` 5 / `partially_verified` 10 / `model_supported` 3 / `unverified` 1；有效独立来源 ≈17 组（论文 11 与 16 同作者同语料，按规则只计 1）

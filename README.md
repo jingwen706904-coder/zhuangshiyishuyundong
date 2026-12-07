@@ -6,7 +6,7 @@
 
 | 批次 | 内容 | 解析方式 |
 | --- | --- | --- |
-| [`2026-12-07_ArtDeco_20papers/`](2026-12-07_ArtDeco_20papers/README.md) | 20 篇开放获取论文（设计史研究偏向），255 页，VLM 高精度 + OCR | TextIn xParse API `parse_mode=vlm` |
+| [`2026-12-07_ArtDeco_20papers/`](2026-12-07_ArtDeco_20papers/README.md) | 20 篇开放获取论文（设计史研究偏向），255 页，VLM 高精度 + OCR；含第一轮结构分析与[第二轮 79 页深度精读](2026-12-07_ArtDeco_20papers/deep_read/README.md) | TextIn xParse API `parse_mode=vlm` |
 | 根目录（本 README 以下） | Owen Jones《装饰的文法》(1856)，612 页 | MinerU API v4 `model_version=vlm` + OCR |
 
 ---
